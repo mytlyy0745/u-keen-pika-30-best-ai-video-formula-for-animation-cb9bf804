@@ -1,0 +1,8 @@
+# Builder notes — u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804
+
+- Session file: ~/agents/agent-949f169f-0a58-41ac-9207-15f90d9c6726/sessions/949f169f-0a58-41ac-9207-15f90d9c6726.jsonl
+- Agent id: 949f169f-0a58-41ac-9207-15f90d9c6726 (Group B builder, scan 2026-12-07)
+- Built under cron makefun-daily-bounty-scan; prompt file is prompt.txt in this dir.
+- Entry text drafted first in drafts.md (3 candidates, pick, 2 revisions).
+- main.py: Python stdlib only, deterministic, writes /output/entry.txt.
+- Note: this entry is a formula (944 chars, 1-1000 gate), not a one-liner joke.
